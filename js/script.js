@@ -59,3 +59,24 @@ if (confirmButton) {
     });
 
 }
+
+// Счётчик нажатий на кнопки "Подробнее"
+let detailsCount = 0;
+
+// Получаем все кнопки мероприятий
+const detailsButtons = document.querySelectorAll(
+    '.event-card button[data-bs-toggle="modal"]'
+);
+
+// Добавляем обработчик для каждой кнопки
+detailsButtons.forEach(function (button) {
+
+    button.addEventListener('click', function () {
+
+        detailsCount++;
+
+        console.log('Количество открытий информации: ' + detailsCount);
+
+    });
+
+});
