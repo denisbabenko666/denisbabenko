@@ -26,8 +26,7 @@ HTML5, CSS3, JavaScript, Bootstrap 5, Font Awesome, Git и GitHub Pages.
 
 ## 5. Скриншот сайта
 
-![Главная страница IT Campus](<img width="488" height="637" alt="screenshot" src="https://github.com/user-attachments/assets/b61533f2-c7b3-4d2e-8733-f0f5dd286212" />
-)
+![Главная страница IT Campus](my-website/images/screenshot.png)
 
 ## 6. Запуск проекта
 Открыть файл `index.html` в браузере.
