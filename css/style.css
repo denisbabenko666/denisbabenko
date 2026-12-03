@@ -95,36 +95,40 @@ body {
 }
 
 
-.icon-blue {
+.icon-1 {
     color: #D8752C;
     background-color: #FFE5D0;
 }
 
-.icon-purple {
+.icon-2 {
     color: #D8752C;
     background-color: #F5E8DD;
 }
 
-.icon-green {
+.icon-3 {
     color: #292929;
     background-color: #E8E8E5;
 }
 
-.icon-red {
+.icon-4 {
     color: #D8752C;
     background-color: #FFE1D5;
 }
 
-.icon-yellow {
+.icon-5 {
     color: #A95716;
     background-color: #FFF0D8;
 }
 
-.icon-cyan {
+.icon-6 {
     color: #555555;
     background-color: #E5E5E1;
 }
 
+.icon-7 {
+    color: #c41f1f;
+    background-color: #E8E8E5;
+}
 
 .event-card .card-body {
     padding: 12px;
